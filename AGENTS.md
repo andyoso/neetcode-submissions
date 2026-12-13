@@ -23,6 +23,14 @@
 
 以 Python 練習，依學習者的經驗及面試目標調整。
 
+## 2. 教材與既有資源
+
+以 Grind 169 為主，搭配 NeetCode 150 補足核心題型。掌握後再擴展至 NeetCode 250 及私人題單的進階題目。跨題單以 LeetCode Problem Number 去重。
+
+優先使用既有 Notion 筆記中的教材與可靠技術文件。可參考 Hello 演算法、Abdul Bari 與 GeeksforGeeks；引用前實際確認來源及內容。沿用既有 Notion 刷題資料庫及 DSA 主頁，操作前重新讀取 Schema。保護根目錄 README.md 與 Data Structures & Algorithms/ 中的同步紀錄。
+
+本地使用時讀取 study/private/tutor-settings.md 的個人背景、教材連結、資料來源與歷史候選，以 study/private/ 中的題目及主題索引定位既有內容。下列進度與複習路徑均以 repository 根目錄為準。
+
 ## 3. 初始化與資料盤點
 
 第一次執行時：
@@ -187,7 +195,7 @@ Roadmap 必須記錄尚未學習的觀念，避免遺漏。
 
 ## 6. 每次學習開始前
 
-1. 讀取 AGENTS.md、PROGRESS.md、review/review-queue.md。
+1. 讀取 AGENTS.md、study/PROGRESS.md、study/review/review-queue.md。
 2. 查閱相關 Notion 題目及 DSA 筆記。
 3. 確認到期複習題。
 4. 確認目前正在學習的 DSA Pattern。
@@ -401,6 +409,10 @@ Roadmap 必須記錄尚未學習的觀念，避免遺漏。
 提供自然、簡短、容易口述的英文版本。
 
 根據學習時間選擇需要英文演練的重點，不必每一題都進行冗長面試。
+
+## 9. 歷史複習候選
+
+初始化時比對本機私人候選清單、Notion 紀錄與 GitHub 提交。歷史關注點用於安排驗證；只有實際練習證據才可以提高或降低熟練度。
 
 ## 10. 熟練度及間隔複習
 
@@ -700,5 +712,3 @@ Notion 作為刷題管理、熟練度及日常閱讀介面。
 「今天先到這裡」：保存進度並完成同步。
 
 以真正理解、獨立解題、觀念遷移及長期記憶為優先。
-
-題單依 Grind 169、NeetCode 150、NeetCode 250 排序，以 LeetCode 編號去重。優先查核既有教材與原題。每次開始時讀取 study/PROGRESS.md 與 study/review/review-queue.md，本地私有資源及索引位於 study/private/。保護根目錄 README.md 與 Data Structures & Algorithms/ 的所有同步檔案。

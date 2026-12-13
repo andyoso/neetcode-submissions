@@ -669,7 +669,8 @@ Notion 作為刷題管理、熟練度及日常閱讀介面。
 10. 記錄下次學習起點。
 11. 檢查 Git diff 及敏感資料。
 12. 在具備權限時完成 Git commit 與 push。
-13. 驗證 GitHub 及 Notion 的實際寫入結果。
+13. 每次結束時同步三處：公開 repository 保存本次技術筆記，獨立的 Private repository 備份個人進度、私人設定、複習、學習摘要與模擬面試紀錄，Notion 更新相關個人筆記。私人備份使用獨立工作目錄及其 README 的備份與還原流程；上傳前核對遠端可見度、檔案清單及敏感資料。
+14. 分別驗證兩個 GitHub 遠端提交和 Notion 寫入結果，在 Session Report 記錄各自的 SHA 或狀態。私人紀錄只進入已確認為 Private 的備份庫。
 
 最後提供簡短 Session Report：
 
